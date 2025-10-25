@@ -1,0 +1,7 @@
+modo_fiesta
+Ventilador: OFF
+LED'S: OFF
+modo_relajado
+Ventilador: OFF
+LED'S: ON
+conf:fin

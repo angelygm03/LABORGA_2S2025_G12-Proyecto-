@@ -1,0 +1,22 @@
+// Configuración de Casa Inteligente
+conf_ini
+
+// Modo FIESTA
+modo_fiesta
+Mensaje en LCD: "Modo: FIESTA"
+Ventilador: ON
+LED'S: Alternandose
+
+// Modo RELAJADO
+modo_relajado
+Mensaje en LCD: "Modo: RELAJADO."
+Ventilador: OFF
+LED'S: OFF
+
+// Modo NOCHE
+modo_noche
+Mensaje en LCD: "Modo: NOCHE."
+Ventilador: OFF
+LED'S: OFF
+
+conf:fin
